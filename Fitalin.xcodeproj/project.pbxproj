@@ -1,0 +1,326 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		604DC3FF2F70C12000F4B52A /* Exercise.swift in Sources */ = {isa = PBXBuildFile; fileRef = 604DC3EE2F70C12000F4B52A /* Exercise.swift */; };
+		604DC4002F70C12000F4B52A /* TrainingViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 604DC3FB2F70C12000F4B52A /* TrainingViewModel.swift */; };
+		604DC4012F70C12000F4B52A /* FitalinApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 604DC3F22F70C12000F4B52A /* FitalinApp.swift */; };
+		604DC4022F70C12000F4B52A /* ActiveWorkoutView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 604DC3EC2F70C12000F4B52A /* ActiveWorkoutView.swift */; };
+		604DC4032F70C12000F4B52A /* GifImageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 604DC3F32F70C12000F4B52A /* GifImageView.swift */; };
+		604DC4042F70C12000F4B52A /* AppTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 604DC3ED2F70C12000F4B52A /* AppTheme.swift */; };
+		604DC4052F70C12000F4B52A /* WorkoutSet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 604DC3FE2F70C12000F4B52A /* WorkoutSet.swift */; };
+		604DC4062F70C12000F4B52A /* ExerciseRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 604DC3F12F70C12000F4B52A /* ExerciseRepository.swift */; };
+		604DC4072F70C12000F4B52A /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 604DC3F52F70C12000F4B52A /* HomeView.swift */; };
+		604DC4082F70C12000F4B52A /* SampleData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 604DC3F82F70C12000F4B52A /* SampleData.swift */; };
+		604DC4092F70C12000F4B52A /* TrainingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 604DC3FA2F70C12000F4B52A /* TrainingView.swift */; };
+		604DC40A2F70C12000F4B52A /* WorkoutSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 604DC3FD2F70C12000F4B52A /* WorkoutSession.swift */; };
+		604DC40B2F70C12000F4B52A /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 604DC3F62F70C12000F4B52A /* MainTabView.swift */; };
+		604DC40C2F70C12000F4B52A /* ExerciseListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 604DC3F02F70C12000F4B52A /* ExerciseListView.swift */; };
+		604DC40D2F70C12000F4B52A /* RestTimerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 604DC3F72F70C12000F4B52A /* RestTimerView.swift */; };
+		604DC40E2F70C12000F4B52A /* SharedUI.swift in Sources */ = {isa = PBXBuildFile; fileRef = 604DC3F92F70C12000F4B52A /* SharedUI.swift */; };
+		604DC40F2F70C12000F4B52A /* HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 604DC3F42F70C12000F4B52A /* HistoryView.swift */; };
+		604DC4102F70C12000F4B52A /* WorkoutExercise.swift in Sources */ = {isa = PBXBuildFile; fileRef = 604DC3FC2F70C12000F4B52A /* WorkoutExercise.swift */; };
+		604DC4112F70C12000F4B52A /* ExerciseDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 604DC3EF2F70C12000F4B52A /* ExerciseDetailView.swift */; };
+		604DC4142F70C23C00F4B52A /* exercises.json in Resources */ = {isa = PBXBuildFile; fileRef = 604DC4132F70C23C00F4B52A /* exercises.json */; };
+		60C0804F2F70BA8B00F5E26C /* SDWebImageSwiftUI in Frameworks */ = {isa = PBXBuildFile; productRef = 60C0804E2F70BA8B00F5E26C /* SDWebImageSwiftUI */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		604DC3EC2F70C12000F4B52A /* ActiveWorkoutView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActiveWorkoutView.swift; sourceTree = "<group>"; };
+		604DC3ED2F70C12000F4B52A /* AppTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTheme.swift; sourceTree = "<group>"; };
+		604DC3EE2F70C12000F4B52A /* Exercise.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Exercise.swift; sourceTree = "<group>"; };
+		604DC3EF2F70C12000F4B52A /* ExerciseDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExerciseDetailView.swift; sourceTree = "<group>"; };
+		604DC3F02F70C12000F4B52A /* ExerciseListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExerciseListView.swift; sourceTree = "<group>"; };
+		604DC3F12F70C12000F4B52A /* ExerciseRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExerciseRepository.swift; sourceTree = "<group>"; };
+		604DC3F22F70C12000F4B52A /* FitalinApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitalinApp.swift; sourceTree = "<group>"; };
+		604DC3F32F70C12000F4B52A /* GifImageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GifImageView.swift; sourceTree = "<group>"; };
+		604DC3F42F70C12000F4B52A /* HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryView.swift; sourceTree = "<group>"; };
+		604DC3F52F70C12000F4B52A /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		604DC3F62F70C12000F4B52A /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		604DC3F72F70C12000F4B52A /* RestTimerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RestTimerView.swift; sourceTree = "<group>"; };
+		604DC3F82F70C12000F4B52A /* SampleData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SampleData.swift; sourceTree = "<group>"; };
+		604DC3F92F70C12000F4B52A /* SharedUI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedUI.swift; sourceTree = "<group>"; };
+		604DC3FA2F70C12000F4B52A /* TrainingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrainingView.swift; sourceTree = "<group>"; };
+		604DC3FB2F70C12000F4B52A /* TrainingViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrainingViewModel.swift; sourceTree = "<group>"; };
+		604DC3FC2F70C12000F4B52A /* WorkoutExercise.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutExercise.swift; sourceTree = "<group>"; };
+		604DC3FD2F70C12000F4B52A /* WorkoutSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutSession.swift; sourceTree = "<group>"; };
+		604DC3FE2F70C12000F4B52A /* WorkoutSet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutSet.swift; sourceTree = "<group>"; };
+		604DC4122F70C18000F4B52A /* Fitalin.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Fitalin.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		604DC4132F70C23C00F4B52A /* exercises.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = exercises.json; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1AB61720AE2943B39C90FDCB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				60C0804F2F70BA8B00F5E26C /* SDWebImageSwiftUI in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		557C2B1B0BEC4FE2A118A4E4 /* Fitalin */ = {
+			isa = PBXGroup;
+			children = (
+				604DC3EC2F70C12000F4B52A /* ActiveWorkoutView.swift */,
+				604DC3ED2F70C12000F4B52A /* AppTheme.swift */,
+				604DC3EE2F70C12000F4B52A /* Exercise.swift */,
+				604DC3EF2F70C12000F4B52A /* ExerciseDetailView.swift */,
+				604DC3F02F70C12000F4B52A /* ExerciseListView.swift */,
+				604DC3F12F70C12000F4B52A /* ExerciseRepository.swift */,
+				604DC3F22F70C12000F4B52A /* FitalinApp.swift */,
+				604DC3F32F70C12000F4B52A /* GifImageView.swift */,
+				604DC3F42F70C12000F4B52A /* HistoryView.swift */,
+				604DC3F52F70C12000F4B52A /* HomeView.swift */,
+				604DC3F62F70C12000F4B52A /* MainTabView.swift */,
+				604DC3F72F70C12000F4B52A /* RestTimerView.swift */,
+				604DC3F82F70C12000F4B52A /* SampleData.swift */,
+				604DC3F92F70C12000F4B52A /* SharedUI.swift */,
+				604DC3FA2F70C12000F4B52A /* TrainingView.swift */,
+				604DC3FB2F70C12000F4B52A /* TrainingViewModel.swift */,
+				604DC3FC2F70C12000F4B52A /* WorkoutExercise.swift */,
+				604DC3FD2F70C12000F4B52A /* WorkoutSession.swift */,
+				604DC3FE2F70C12000F4B52A /* WorkoutSet.swift */,
+				604DC4132F70C23C00F4B52A /* exercises.json */,
+				604DC4122F70C18000F4B52A /* Fitalin.app */,
+			);
+			path = Fitalin;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		56CF5AF00DE04A2796047F41 /* Fitalin */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2E694625B42D47D4BEF19058 /* Build configuration list for PBXNativeTarget "Fitalin" */;
+			buildPhases = (
+				C5778839E95C427290E808AA /* Sources */,
+				1AB61720AE2943B39C90FDCB /* Frameworks */,
+				EE9A6BE0A9244292A462945F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Fitalin;
+			productName = Fitalin;
+			productReference = 604DC4122F70C18000F4B52A /* Fitalin.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		98DCCC73620249D3BD4702C2 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					56CF5AF00DE04A2796047F41 = {
+						CreatedOnToolsVersion = 16.0;
+						LastSwiftMigration = 2630;
+					};
+				};
+			};
+			buildConfigurationList = A4455D7EA43443D9AAB1FDE5 /* Build configuration list for PBXProject "Fitalin" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 557C2B1B0BEC4FE2A118A4E4 /* Fitalin */;
+			packageReferences = (
+				60C0804D2F70BA8B00F5E26C /* XCRemoteSwiftPackageReference "SDWebImageSwiftUI" */,
+			);
+			productRefGroup = 557C2B1B0BEC4FE2A118A4E4 /* Fitalin */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				56CF5AF00DE04A2796047F41 /* Fitalin */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		EE9A6BE0A9244292A462945F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				604DC4142F70C23C00F4B52A /* exercises.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C5778839E95C427290E808AA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				604DC3FF2F70C12000F4B52A /* Exercise.swift in Sources */,
+				604DC4002F70C12000F4B52A /* TrainingViewModel.swift in Sources */,
+				604DC4012F70C12000F4B52A /* FitalinApp.swift in Sources */,
+				604DC4022F70C12000F4B52A /* ActiveWorkoutView.swift in Sources */,
+				604DC4032F70C12000F4B52A /* GifImageView.swift in Sources */,
+				604DC4042F70C12000F4B52A /* AppTheme.swift in Sources */,
+				604DC4052F70C12000F4B52A /* WorkoutSet.swift in Sources */,
+				604DC4062F70C12000F4B52A /* ExerciseRepository.swift in Sources */,
+				604DC4072F70C12000F4B52A /* HomeView.swift in Sources */,
+				604DC4082F70C12000F4B52A /* SampleData.swift in Sources */,
+				604DC4092F70C12000F4B52A /* TrainingView.swift in Sources */,
+				604DC40A2F70C12000F4B52A /* WorkoutSession.swift in Sources */,
+				604DC40B2F70C12000F4B52A /* MainTabView.swift in Sources */,
+				604DC40C2F70C12000F4B52A /* ExerciseListView.swift in Sources */,
+				604DC40D2F70C12000F4B52A /* RestTimerView.swift in Sources */,
+				604DC40E2F70C12000F4B52A /* SharedUI.swift in Sources */,
+				604DC40F2F70C12000F4B52A /* HistoryView.swift in Sources */,
+				604DC4102F70C12000F4B52A /* WorkoutExercise.swift in Sources */,
+				604DC4112F70C12000F4B52A /* ExerciseDetailView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		0CB84E94E5104EA0AA46986B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		4DB29DDE9B554AE9B3334546 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_IDENTIFIER = com.fitalin.app;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = Z875C25XJV;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.fitalin.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		871D3CCF09E445C0BFA0901F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_IDENTIFIER = com.fitalin.app;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = Z875C25XJV;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.fitalin.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		D3259B4D88AC4E3DB2CAA00D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2E694625B42D47D4BEF19058 /* Build configuration list for PBXNativeTarget "Fitalin" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4DB29DDE9B554AE9B3334546 /* Debug */,
+				871D3CCF09E445C0BFA0901F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A4455D7EA43443D9AAB1FDE5 /* Build configuration list for PBXProject "Fitalin" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D3259B4D88AC4E3DB2CAA00D /* Debug */,
+				0CB84E94E5104EA0AA46986B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		60C0804D2F70BA8B00F5E26C /* XCRemoteSwiftPackageReference "SDWebImageSwiftUI" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/SDWebImage/SDWebImageSwiftUI.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 3.1.4;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		60C0804E2F70BA8B00F5E26C /* SDWebImageSwiftUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 60C0804D2F70BA8B00F5E26C /* XCRemoteSwiftPackageReference "SDWebImageSwiftUI" */;
+			productName = SDWebImageSwiftUI;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 98DCCC73620249D3BD4702C2 /* Project object */;
+}
